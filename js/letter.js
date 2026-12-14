@@ -12,10 +12,10 @@
   const LETTER_PARAGRAPHS = (SETTINGS.letterParagraphs && SETTINGS.letterParagraphs.length)
     ? SETTINGS.letterParagraphs
     : [
-        'I wanted to send this the way old sailors used to send word home — sealed up, set adrift, and trusted to find its way to you.',
-        "Today is your day, and I hope it feels exactly like that: unhurried, warm, and full of small good things. You deserve every bit of it.",
-        'Thank you for being the kind of person whose presence makes ordinary days feel like something worth remembering. This little corner of the internet is just a small way of saying so.',
-        "However you spend today, I hope it's surrounded by people who love you as much as I do. Happy birthday."
+        'Aku ingin mengirim surat ini seperti pelaut zaman dulu — disegel, dihanyutkan, dan dipercayakan untuk sampai kepadamu.',
+        'Hari ini adalah harimu, dan aku berharap terasa tenang, hangat, dan dipenuhi hal-hal kecil yang baik. Kamu layak mendapatkan semuanya.',
+        'Terima kasih sudah menjadi sosok yang membuat hari biasa terasa layak dikenang. Sudut kecil di internet ini adalah caraku menyampaikannya.',
+        'Apa pun yang kamu lakukan hari ini, aku berharap kamu dikelilingi orang-orang yang mencintaimu sebanyak aku mencintaimu. Selamat ulang tahun.'
       ];
 
   let typed = false;
@@ -98,7 +98,7 @@
     });
     stage.setAttribute('role', 'button');
     stage.setAttribute('tabindex', '0');
-    stage.setAttribute('aria-label', 'Open the letter');
+    stage.setAttribute('aria-label', 'Buka surat');
   }
 
   if (document.readyState === 'loading') {
